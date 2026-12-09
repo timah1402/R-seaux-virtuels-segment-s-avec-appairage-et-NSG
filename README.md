@@ -27,6 +27,6 @@ Séparer l'environnement de **développement** (dev) et celui de **production** 
 - Jour 1 : [création des réseaux virtuels](jour-1.md)
 - Jour 2 : [machines virtuelles de test](jour-2.md)
 - Jour 3 : [appairage et règles NSG](jour-3.md)
-- Jour 4 : tests et validation
+- Jour 4 : [tests et validation](jour-4.md)
 
 Les notions théoriques sont expliquées dans [notions-cles.md](notions-cles.md).
