@@ -62,7 +62,10 @@
 
 ## 5. Ce que j'ai appris
 
-_À compléter en 3–4 lignes avec tes propres mots._
+- Un **groupe de ressources** sert de dossier : il regroupe toutes les ressources du projet et permet de tout supprimer en une seule fois à la fin.
+- Deux VNet sont **isolés par défaut** : sans configuration supplémentaire, aucune communication n'est possible entre eux.
+- Pour pouvoir appairer deux VNet plus tard, leurs plages d'adresses **ne doivent pas se chevaucher** (10.10.0.0/16 et 10.20.0.0/16).
+- Azure **réserve 5 adresses** dans chaque sous-réseau : un /24 offre donc 251 adresses utilisables au lieu de 256.
 
 ## 6. Prochaine étape (jour 2)
 

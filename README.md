@@ -25,7 +25,7 @@ Séparer l'environnement de **développement** (dev) et celui de **production** 
 ## Rendus
 
 - Jour 1 : [création des réseaux virtuels](jour-1.md)
-- Jour 2 : machines virtuelles de test
+- Jour 2 : [machines virtuelles de test](jour-2.md)
 - Jour 3 : appairage et règles NSG
 - Jour 4 : tests et validation
 
